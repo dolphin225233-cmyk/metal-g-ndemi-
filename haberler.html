@@ -1,0 +1,173 @@
+<section id="haberler-sayfasi" style="display:none; padding:30px; color:white;">
+    <h1>METALZONE | HABERLER</h1>
+
+    <article>
+        <h2>🎸 Metal Dünyasından Haberler</h2>
+        <p>Metal müzik dünyasındaki son gelişmeler burada yayınlanacak.</p>
+    </article>
+
+    <article>
+        <h2>🔥 Yeni Albümler</h2>
+        <p>Sevilen metal gruplarının yeni albüm duyuruları.</p>
+    </article>
+
+    <article>
+        <h2>🤘 Konserler</h2>
+        <p>Yaklaşan konserler ve metal festivalleri.</p>
+    </article>
+
+    <button onclick="document.getElementById('haberler-sayfasi').style.display='none'; document.getElementById('ana-sayfa').style.display='block';">
+        Ana Sayfaya Dön
+    </button>
+</section>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>METALZONE | Haberler</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #101010;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #080808;
+            padding: 25px 15px;
+            text-align: center;
+            border-bottom: 3px solid #b00000;
+        }
+
+        header h1 {
+            color: #e00000;
+            font-size: 32px;
+            letter-spacing: 4px;
+        }
+
+        nav {
+            background: #191919;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px 15px;
+        }
+
+        .title {
+            color: #e00000;
+            border-left: 5px solid red;
+            padding-left: 12px;
+            margin-bottom: 25px;
+        }
+
+        .news-card {
+            background: #1b1b1b;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 22px;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .news-card:hover {
+            border-color: #d00000;
+            transform: translateY(-3px);
+        }
+
+        .news-card h2 {
+            color: #ff3030;
+            margin-bottom: 12px;
+        }
+
+        .news-card p {
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        .category {
+            display: inline-block;
+            background: #a00000;
+            padding: 5px 10px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+            font-size: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #080808;
+            color: #777;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>METALZONE</h1>
+    <p>METAL MÜZİĞİNİN MERKEZİ</p>
+</header>
+
+<nav>
+    <a href="./index.html">Ana Sayfa</a>
+    
+    
+</nav>
+
+<div class="container">
+
+    <h1 class<a href="./index.html">Ana Sayfa</a>="title">METAL HABERLERİ</h1>
+
+    <div class="news-card">
+        <span class="category">GRUP HABERLERİ</span>
+        <h2>Metal Dünyasından Gelişmeler</h2>
+        <p>Metal müzik dünyasındaki gruplar, sanatçılar ve gelişmeler hakkında haberler burada yayınlanacak.</p>
+    </div>
+
+    <div class="news-card">
+        <span class="category">ALBÜMLER</span>
+        <h2>Yeni Albüm Haberleri</h2>
+        <p>Yeni çıkan metal albümleri, albüm duyuruları ve müzik incelemeleri.</p>
+    </div>
+
+    
+
+    <div class="news-card">
+        <span class="category">MÜZİK</span>
+        <h2>Yeni Şarkılar</h2>
+        <p>Metal dünyasından yeni single, klip ve şarkı yayınları.</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 METALZONE | Tüm Hakları Saklıdır.
+</footer>
+
+</body>
+</html>

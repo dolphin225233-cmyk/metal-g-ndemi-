@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>METALGUNDEMİ | Metal Music</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+    background: #111;
+    border-bottom: 2px solid #c40000;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #e00000;
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: red;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 330px;
+    padding: 75px 25px;
+    text-align: center;
+    background:
+    radial-gradient(circle, #510000, #180000 45%, #090909 80%);
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #ff1717;
+    margin-bottom: 15px;
+    text-shadow: 0 0 20px #a00000;
+}
+
+.hero p {
+    color: #ccc;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    background: #d00000;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.hero button:hover {
+    background: #ff2525;
+}
+
+/* GENERAL */
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.section-title {
+    color: #ff2020;
+    font-size: 25px;
+    border-left: 4px solid red;
+    padding-left: 12px;
+    margin-bottom: 25px;
+}
+
+/* NEWS */
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.news-card {
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 7px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    border-color: red;
+}
+
+.news-image {
+    height: 145px;
+    background: linear-gradient(135deg, #520000, #171717);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+}
+
+.news-card h3 {
+    padding: 15px 15px 8px;
+    font-size: 17px;
+}
+
+.news-card p {
+    color: #aaa;
+    padding: 0 15px 18px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ARTISTS */
+
+.artists {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.artist {
+    background: #171717;
+    border: 1px solid #333;
+    padding: 25px 10px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.artist h3 {
+    color: #ff3333;
+    margin-bottom: 8px;
+}
+
+.artist p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111;
+    color: #777;
+    border-top: 1px solid #8b0000;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+</div>
+<body>
+<div id="ana-sayfa">
+<header>
+    <div class="logo">METALGUNDEMİ</div>
+
+    <nav>
+        <a href="./haberler.html">Haberler</a>
+        
+        <a href="#artists">Gruplar</a>
+        
+      
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>METALGUNDEMİNDE NELER VAR </h1>
+    <p>Metal müziğin bilgileri </p>
+
+    <button onclick="document.getElementById('news').scrollIntoView({behavior:'smooth'})">
+        HABERLERİ KEŞFET
+    </button>
+</section>
+
+<main class="container">
+
+    <section id="news">
+        <h2 class="section-title">SON HABERLER</h2>
+
+        <div class="news-grid">
+
+            <article class="news-card">
+               <div class="news-image">🎸</div> 
+    
+                </>
+                <h3>Metal Dünyası</h3>
+                <p>Metal müzik dünyasından gelişmeler ve yeni albüm tanıtımları.</p>
+            </article>
+
+            
+
+            
+
+        </div>
+    </section>
+
+    <section id="artists" style="margin-top:55px;">
+        <h2 class="section-title">POPÜLER GRUPLAR</h2>
+
+        
+
+            <div class="artist">
+    <a href="slipknot.html">
+        <h3>Slipknot</h3>
+    </a>
+    <p>Nu Metal</p>
+            </div>
+            </>
+<div class="artist ">
+    <a href="korn.html">
+        <h3>Korn</h3>
+      <p>Nu Metal</p>
+    </a>
+</div>
+      
+
+        <div class="artist">
+    <a href="metallica.html">
+        <h3>Metallica</h3>
+    </a>
+    <p>Thrash Metal</p>
+        </div>
+    
+        </a>    
+            <div class="artist">
+    <a href="avenged.html">
+        <h3>Avenged Sevenfold</h3>
+    </a>
+    <p>Heavy Metal</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 METALGUNDEMİ | TUM HAKLARI SAKLIDIR. </p>
+    <p style="margin-top:8px;">FOR METALHEADS 🤘</p>
+</footer>
+
+</body>
+</html>
